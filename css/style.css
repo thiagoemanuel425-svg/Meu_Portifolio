@@ -288,7 +288,7 @@ background-color:var(--color-bg-surface);
 .section {
     max-width: 800px;
     margin: 40px auto;
-    padding: 30px;
+    padding: 10px;
 
     background: #0a0ae2;
     border: 1px solid #17171aa4;
@@ -533,7 +533,7 @@ background-color:var(--color-bg-surface);
 /* Parágrafo */
 #sobre .card-text {
     color: #18171700;
-    line-height: 1.8;
+    line-height: 1.10;
 }}
 #sobre {
     background-color: red !important;
@@ -546,4 +546,35 @@ h1, h2, h3 {
     letter-spacing: 2px;
 }
 
-    
+ .teste{
+padding-inline: 15px;
+ }
+
+ #habilidades {
+    position: absolute;
+    top: 0;
+}
+
+ .habilidades-card{
+      background-color: rgba(20, 20, 30, 0.92);
+
+    border: 1px solid #ff1744;
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 0 20px rgba(255, 23, 68, 0.25);
+ 
+}
+
+.hablidades{
+    background: rgba(0, 0, 0, 0.45);
+    padding: 25px;
+    border-radius: 15px;
+    color: rgb(241, 4, 4);
+}
+.icon-image{
+  width: 50px;
+  height: 50px;
+  margin-left: 25rem;
+}
