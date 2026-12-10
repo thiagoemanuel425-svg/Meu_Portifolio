@@ -1,23 +1,74 @@
 <!DOCTYPE html >
-<html lang="pt-br">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Th miku</title>
-    <link href="https://fonts.googleapis.com/css2?family=Black+Ops+One&family=Montserrat:wght@400;700;900&display=swap" rel="stylesheet">
-</head>
+      <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Th miku</title>
+    <!--favicon-->
+  <link rel="icon" type="image/x-icon" href="assets/download.ico">
+  <!--Fontes Google-->
+  
+  <!--Folha de estilo-->
+  <link rel ="stylesheet" href="css/style.css">                                           
+<!-- Seção Sobre -->
+ <main>
 
 <body id="sobre" class="section section-alt"
     style="
-        background-image: url('assets/persona-fundo.png');
+        background-image: url('assets/Persona-fundo.png');
         background-size: cover;
         background-position: center;
         background-repeat: no-repeat;
         min-height: 1000px;
         
     ">
-<!-- Seção Sobre -->
- <main >
+     <!--Navegação-->
+  <header id="topo" class ="site-header" data-site-header>
+    <div class="container header-inner ">
+      <a href="#home" class="Brand-logo" aria-label="th miku-Pagina Inicial">
+      <span class="Brand-mark" aria-hidden="true"><img class="img" src="assets/download.ico"></span>
+      <span class="Brand-text">th miku <span class="brand-accent">.dev</span>
+      </span>
+    </a>
+    <!--Controle checkbox invisivel-->
+    <input type="checkbox"
+    id ="nav-toggle"
+    class="nav-toggle-input"
+    aria-label="Abrir ou fechar menu de navegação"
+    data-nav-checkbox
+    >
+    <label for="nav-toggle"
+    class="nav-toggle-btn"
+    data-nav-toggle
+    >
+    <span class="hambuger-lines" aria-hidden="true"></span>
+    <span class="sr-only">Menu</span>
+    </label>
+    <navi
+     id="primary-navigation"
+    class ="primary-nav"
+    data-nav-menu>
+    <ul class="nav-list">
+      <li class="nav-item">
+        <a href="index.html"class ="nav-link" data-nav-link>Inicio</a>
+        </li>
+        <li class="nav-item">
+        <a href="sobre.html"class ="nav-link" data-nav-link>Sobre</a>
+        </li>
+        <li class="nav-item">
+          <a href="habilidades.html"class ="nav-link" data-nav-link>habilidades</a>
+        </li>
+          <li class="nav-item">
+          <a href="#home"class ="nav-link" data-nav-link>Projetos</a>
+          <li class="nav-item">
+             <a href="#home"class ="nav-link" data-nav-link>Experiência</a>
+          <li class="nav-item">
+             <a href="contato.html"class ="nav-link" data-nav-link>Contato</a>
+        </li>
+      </li>
+    </ul>
+
+    </nav>
+    </div>
+  </header>
 
 <div class="sobre-conteudo">
    <h3 style="color: rgb(245, 146, 146) !important;
@@ -34,14 +85,21 @@
                     builds, missões e finais alternativos.
                 </p>
 
-       <h1 class="card-text" style="color: rgb(247, 229, 229)">
-        😎 Motivação: Assim como muitos me esforcei copiei codigos que nem imaginava que teria tanta coisa e no final consegui fazer meu primeiro site.
+       <h1 class="card-text" style="color: rgb(255, 0, 0)">
+        😎 Motivação: Assim como muitos me esforcei, e no final consegui fazer meu primeiro site.
            </h1>
+           <h1 class="card-text" style="color: rgb(0, 17, 255)">
+           copiei codigos que nem imaginava que teria tanta coisa.
+           </h1>
+    <h1 class="card-text" style="color: rgb(162, 0, 255)">
+      e no final consegui fazer meu primeiro site.
+     </h1>
       <h1 class="card-text" style="color: rgb(247, 229, 229)">
         Cada escolha pode mudar seu destino👍
       </h1>
-      <h1 class="card-title" style="color: rgb(247, 229, 229)">
-        Prepare-se para descobrir o que o metaverso pode propocionar...😯
+      
+      <h1 class="card-title" style="color: rgb(216, 0, 0)">
+        Prepare-se para descobrir  o metaverso
       </h1>
     </a>
 <img src="assets/images(7).jpg"

@@ -138,9 +138,17 @@ address {
 /* Container centralizado */
 .container {
   width: min(100% - 2.5rem, var(--container-max));
-  margin-inline: auto;
-}
+  margin-top: auto;
 
+}
+.container-header{
+   display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding-block: 0.75rem; 
+}
 /* Cabeçalho e Navegação */
 .site-header {
   position: sticky;
@@ -184,7 +192,7 @@ address {
   background-color: var(--color-accent-dim);
   border: 1px solid var(--color-accent-border);
   color: var(--color-accent);
-  font-family: 'JetBrains Mono', monospace;
+  font-family: '', monospace;
   font-size: 0.875rem;
   font-weight: 600;
 }
@@ -578,3 +586,37 @@ padding-inline: 15px;
   height: 50px;
   margin-left: 25rem;
 }
+body {
+    font-family: 'Rajdhani', sans-serif;
+    color: #e5f3ff;
+}
+
+h1, h2, h3 {
+    font-family: 'Exo 2', sans-serif;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 900;
+}
+
+.titulo {
+    color: #65cfff;
+    text-shadow: 0 0 12px #168bc9;
+}
+
+a {
+    color: #62c9ed;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+a:hover {
+    color: white;
+}
+
+#contato{
+    top: 0;
+}
+.submit{
+ color :#ec000040
+}
+
